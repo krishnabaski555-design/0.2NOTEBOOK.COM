@@ -1,0 +1,6 @@
+{
+  "name": "0.2 Notebook",
+  "description": "Upload, share, and access high-quality study notes for free.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
